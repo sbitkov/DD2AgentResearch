@@ -24,5 +24,8 @@
     "interview": "retrospective agent statements, not independent evidence"
   },
   "notes": "No raw Codex system/developer messages, private reasoning, local paths, account or session IDs are included.",
-  "last_command_record_ordinal": 2408
+  "last_command_record_ordinal": 2408,
+  "published_critical_event_count": 32,
+  "published_boss_command_count": 70,
+  "published_event_data_kind": "curated critical-event subset; complete reconstructed 809 event records held in local private archive"
 }
